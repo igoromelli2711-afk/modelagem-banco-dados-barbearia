@@ -1,5 +1,7 @@
 # Modelagem de Banco de Dados — Barbearia
+## Diagrama Entidade-Relacionamento (DER)
 
+![Diagrama Entidade-Relacionamento](DER.png)
 ## Sobre o projeto
 
 Projeto acadêmico desenvolvido no curso de Engenharia de Software, com foco na modelagem de um banco de dados para o gerenciamento de uma barbearia.
